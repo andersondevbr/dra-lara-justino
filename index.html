@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dra. Lara Justino | Cirurgiã-Dentista · Prótese e Implantes</title>
+<meta name="description" content="Dra. Lara Justino, cirurgiã-dentista (CRO-CE 14779). Prótese dentária, implantodontia, cirurgia oral e clareamento. Agende sua avaliação.">
+<meta property="og:title" content="Dra. Lara Justino | Cirurgiã-Dentista">
+<meta property="og:description" content="Agende sua avaliação.">
+<meta property="og:image" content="https://andersondevbr.github.io/dra-lara-justino/img/logo.jpg">
+<link rel="icon" href="img/icone.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#762f40;--escuro:#4f1d2a;--rose:#fbc9c2;--creme:#fbf5f3;--texto:#3b2a2e}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{font-family:Sora,system-ui,sans-serif;color:var(--texto);background:var(--creme);line-height:1.7;font-weight:300;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.w{width:min(1100px,90%);margin:auto}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--vinho);line-height:1.15;font-weight:700}
+h1{font-size:clamp(2.3rem,6vw,4rem)}
+h2{font-size:clamp(1.8rem,4.5vw,2.7rem);margin-bottom:14px}
+h1 em,h2 em{font-weight:500;color:#c9756b}
+.tag{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--vinho);font-weight:600;margin-bottom:12px}
+header{position:sticky;top:0;z-index:9;background:var(--vinho);color:var(--creme)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem}
+.marca img{width:46px;height:46px}
+nav{display:flex;gap:26px;font-size:.85rem}
+nav a:hover{color:var(--rose)}
+.btn{display:inline-block;background:var(--vinho);color:#fff;padding:14px 28px;border-radius:50px;font-weight:600;font-size:.9rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:var(--escuro)}
+.btn.claro{background:var(--rose);color:var(--escuro)}
+.btn.linha{background:none;color:var(--vinho);border:1px solid var(--vinho)}
+section{padding:80px 0}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero{padding:56px 0 72px;background:linear-gradient(115deg,#fff 55%,#fbe3df)}
+.hero p{margin:20px 0 30px;max-width:480px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.foto{border-radius:220px 220px 22px 22px;overflow:hidden;box-shadow:18px 18px 0 var(--vinho);width:min(400px,92%);justify-self:center;aspect-ratio:35/55;background:#fff}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:top}
+.faixa{background:var(--escuro);color:var(--creme);padding:30px 0}
+.faixa .w{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.faixa b{display:block;font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--rose);font-weight:500}
+.faixa span{font-size:.8rem}
+ul.info{list-style:none;margin:22px 0 30px}
+ul.info li{padding:10px 0;border-bottom:1px solid #ead9d5}
+ul.info li::before{content:"◆";color:#e39a90;margin-right:10px;font-size:.7rem}
+.centro{text-align:center;max-width:640px;margin:0 auto 44px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:20px;padding:28px;border-top:4px solid var(--vinho);box-shadow:0 8px 30px #762f4012;display:flex;flex-direction:column}
+.card h3{font-size:1.25rem;margin-bottom:10px}
+.card p{font-size:.9rem;flex:1}
+.card a{margin-top:18px;font-size:.82rem;font-weight:600;color:var(--vinho)}
+.rosa{background:#fff}
+.destaques{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:860px;margin:auto}
+.destaques img{border-radius:20px;width:100%;box-shadow:0 12px 34px #0002}
+.destaques div{display:flex;flex-direction:column;gap:18px;text-align:center}
+.destaques .btn{align-self:center}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:auto}
+.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 60%;border-radius:16px}
+.vinho{background:var(--vinho);color:var(--creme)}
+.vinho h2,.vinho .tag{color:var(--rose)}
+.vinho img{border-radius:20px}
+details{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px;max-width:760px;margin-inline:auto}
+summary{cursor:pointer;font-weight:600;color:var(--vinho)}
+details p{padding-top:10px;font-size:.9rem}
+.final{text-align:center;background:var(--escuro);color:var(--creme)}
+.final img{width:min(360px,90%);margin:0 auto 24px;border-radius:20px}
+.final h2{color:var(--rose)}
+.final p{margin-bottom:28px}
+footer{background:#351219;color:#e8d3d0;text-align:center;font-size:.76rem;padding:26px 20px 90px}
+.zap{position:fixed;right:18px;bottom:18px;z-index:10;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px #0004}
+.zap svg{width:32px;fill:#fff}
+@media(max-width:780px){
+nav{display:none}
+section{padding:60px 0}
+.duas{grid-template-columns:1fr;gap:44px}
+.hero{padding-top:34px;text-align:center}
+.hero p{margin-inline:auto}
+.acoes{justify-content:center}
+.faixa .w{grid-template-columns:1fr}
+.destaques{grid-template-columns:1fr;max-width:420px}
+.galeria{grid-template-columns:1fr 1fr;gap:10px}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <a class="marca" href="#topo"><img src="img/icone.jpg" alt="">Dra. Lara Justino</a>
+ <nav><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#fotos">Fotos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Agendar</a></nav>
+</div></header>
+
+<main id="topo">
+<section class="hero"><div class="w duas">
+ <div>
+  <div class="tag">Cirurgiã-dentista · CRO-CE 14779</div>
+  <h1>Seu sorriso merece <em>esse cuidado</em></h1>
+  <p>Prótese dentária, implantes, cirurgia oral e estética para você voltar a sorrir, falar e mastigar com confiança.</p>
+  <div class="acoes"><a class="btn" data-zap>Agendar avaliação</a><a class="btn linha" href="#tratamentos">Ver tratamentos</a></div>
+ </div>
+ <div class="foto"><img src="img/hero.jpg" alt="Dra. Lara Justino sorrindo"></div>
+</div></section>
+
+<div class="faixa"><div class="w">
+ <div><b>Prótese Dentária</b><span>Especialista</span></div>
+ <div><b>Implantodontia</b><span>Especialista</span></div>
+ <div><b>Cirurgia Oral</b><span>Pós-graduada</span></div>
+</div></div>
+
+<section id="sobre"><div class="w duas">
+ <div class="foto"><img src="img/sobre.jpg" alt="Retrato da Dra. Lara Justino" loading="lazy"></div>
+ <div>
+  <div class="tag">Sobre</div>
+  <h2>Prazer, <em>Dra. Lara</em></h2>
+  <p>Cirurgiã-dentista, cuida de cada detalhe do tratamento com responsabilidade, técnica e atenção, buscando resultados seguros e naturais na Serra da Ibiapaba.</p>
+  <ul class="info"><li>Especialista em Prótese Dentária</li><li>Especialista em Implantodontia</li><li>Pós-graduada em Cirurgia Oral</li></ul>
+  <a class="btn" data-zap>Falar no WhatsApp</a>
+ </div>
+</div></section>
+
+<section id="tratamentos" class="rosa"><div class="w">
+ <div class="centro"><div class="tag">Tratamentos</div><h2>Como posso <em>cuidar de você</em></h2></div>
+ <div class="cards">
+  <article class="card"><h3>Próteses</h3><p>Total, parcial removível, parcial flexível, fixa, coroa e sobre implante (overdenture).</p><a data-zap="próteses">Quero saber mais →</a></article>
+  <article class="card"><h3>Implantes</h3><p>Reposição de dentes perdidos, devolvendo estética, mastigação e segurança ao sorrir.</p><a data-zap="implantes">Quero saber mais →</a></article>
+  <article class="card"><h3>Clareamento</h3><p>De consultório e caseiro, com um protocolo pensado para o seu sorriso.</p><a data-zap="clareamento">Quero saber mais →</a></article>
+  <article class="card"><h3>Cirurgia oral</h3><p>Extração de sisos (terceiros molares) e extrações simples, com avaliação cuidadosa.</p><a data-zap="cirurgia oral">Quero saber mais →</a></article>
+  <article class="card"><h3>Urgências</h3><p>Atendimento para dentes com dor ou infecção.</p><a data-zap="um atendimento de urgência">Pedir atendimento →</a></article>
+  <article class="card"><h3>Restaurações</h3><p>Recuperação de dentes danificados, com função e aparência natural.</p><a data-zap="restaurações">Quero saber mais →</a></article>
+  <article class="card"><h3>Limpeza</h3><p>Prevenção e cuidado com a gengiva, removendo placa e tártaro.</p><a data-zap="limpeza">Quero saber mais →</a></article>
+  <article class="card"><h3>Atendimento infantil</h3><p>Cuidado com a saúde bucal das crianças.</p><a data-zap="atendimento infantil">Quero saber mais →</a></article>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <div class="centro"><div class="tag">Em destaque</div><h2>Sorrir sem medo <em>muda tudo</em></h2></div>
+ <div class="destaques">
+  <div><img src="img/clareamento.jpg" alt="Condições especiais para clareamento caseiro e de consultório" loading="lazy"><a class="btn" data-zap="clareamento">Perguntar sobre clareamento</a></div>
+  <div><img src="img/protese.jpg" alt="Prótese fixa sem implante" loading="lazy"><a class="btn" data-zap="prótese fixa">Perguntar sobre prótese fixa</a></div>
+ </div>
+</div></section>
+
+<section id="fotos" class="rosa"><div class="w">
+ <div class="centro"><div class="tag">No consultório</div><h2>Informação que <em>cuida</em></h2><p>Explicar com clareza faz parte do atendimento.</p></div>
+ <div class="galeria">
+  <img src="img/consultorio-1.jpg" alt="Dra. Lara explicando com modelos dentários" loading="lazy">
+  <img src="img/consultorio-2.jpg" alt="Dra. Lara no consultório" loading="lazy">
+  <img src="img/consultorio-3.jpg" alt="Dra. Lara falando sobre dor na mandíbula" loading="lazy">
+  <img src="img/consultorio-4.jpg" alt="Dra. Lara falando sobre saúde da gengiva" loading="lazy">
+  <img src="img/retrato.jpg" alt="Dra. Lara, cirurgiã-dentista" loading="lazy">
+  <img src="img/lara.jpg" alt="Dra. Lara em um jardim" style="object-position:center 30%" loading="lazy">
+ </div>
+</div></section>
+
+<section class="vinho"><div class="w duas">
+ <div><div class="tag">Formação</div><h2>Estudo que vira resultado</h2><p>Apresentação no Instituto Cearense de Especialidades Odontológicas (ICEO / Uningá): <i>“Planejamento protético e complicações mecânicas da prótese protocolo sobre implantes: uma revisão de literatura”</i>.</p></div>
+ <img src="img/formacao.jpg" alt="Dra. Lara apresentando seu trabalho sobre próteses em implantes" loading="lazy">
+</div></section>
+
+<section id="duvidas"><div class="w">
+ <div class="centro"><div class="tag">Dúvidas</div><h2>Perguntas <em>frequentes</em></h2></div>
+ <details><summary>Como faço para agendar?</summary><p>Toque em qualquer botão de agendamento: a conversa abre direto no WhatsApp.</p></details>
+ <details><summary>Qual prótese é indicada para mim?</summary><p>Depende de quantos dentes faltam e das condições da sua boca. A indicação é feita na avaliação.</p></details>
+ <details><summary>Dá para fazer prótese fixa sem implante?</summary><p>Em alguns casos, sim, apoiando a prótese em dentes preparados. Só a avaliação confirma a indicação.</p></details>
+ <details><summary>Clareamento é tudo igual?</summary><p>Não. Existe o de consultório e o caseiro, e o protocolo é definido para cada paciente.</p></details>
+</div></section>
+
+<section id="contato" class="final"><div class="w">
+ <img src="img/logo.jpg" alt="Dra. Lara Justino, cirurgiã-dentista">
+ <h2>Agende sua avaliação</h2>
+ <p>Serra da Ibiapaba – CE · WhatsApp (88) 99275-1361</p>
+ <div class="acoes" style="justify-content:center"><a class="btn claro" data-zap>Agendar pelo WhatsApp</a><a class="btn claro" href="https://www.instagram.com/dra.laraajustino_/" target="_blank" rel="noopener">Instagram</a></div>
+</div></section>
+</main>
+<footer>Dra. Lara Justino · Cirurgiã-Dentista · CRO-CE 14779<br>Proposta de site criada por <a href="https://www.instagram.com/anderson.fsfs/">AndersonDev</a></footer>
+<a class="zap" data-zap aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.200-1.360A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.300-1.200l-.3-.2-3.1.8.8-3-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.1c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.040-.38-1.99-1.230-.73-.65-1.230-1.460-1.370-1.710-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.340-.76-1.840-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.060s.89 2.390 1.010 2.560c.12.16 1.750 2.670 4.230 3.740.59.26 1.050.41 1.410.52.59.19 1.130.16 1.560.1.48-.07 1.460-.6 1.670-1.180.21-.58.21-1.070.14-1.180-.06-.1-.22-.16-.47-.28z"/></svg></a>
+<script>
+document.querySelectorAll('[data-zap]').forEach(a=>{const t=a.dataset.zap;a.href='https://wa.me/5588992751361?text='+encodeURIComponent(t?`Olá, Dra. Lara! Gostaria de saber sobre ${t}.`:'Olá, gostaria de agendar uma avaliação com a Dra. Lara Justino ✨🦷');a.target='_blank';a.rel='noopener'})
+</script>
+</body>
+</html>
