@@ -8,8 +8,8 @@
 <meta name="description" content="Dra. Lara Justino, cirurgiã-dentista (CRO-CE 14779). Prótese dentária, implantodontia, cirurgia oral e clareamento. Agende sua avaliação.">
 <meta property="og:title" content="Dra. Lara Justino | Cirurgiã-Dentista">
 <meta property="og:description" content="Agende sua avaliação.">
-<meta property="og:image" content="https://andersondevbr.github.io/dra-lara-justino/img/logo.jpg">
-<link rel="icon" href="img/icone.jpg">
+<meta property="og:image" content="https://andersondevbr.github.io/dra-lara-justino/img/logo.jpg?v=2">
+<link rel="icon" href="img/icone.jpg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -60,11 +60,10 @@ ul.info li::before{content:"◆";color:#e39a90;margin-right:10px;font-size:.7rem
 .destaques img{border-radius:20px;width:100%;box-shadow:0 12px 34px #0002}
 .destaques div{display:flex;flex-direction:column;gap:18px;text-align:center}
 .destaques .btn{align-self:center}
-.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:auto}
-.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 60%;border-radius:16px}
 .vinho{background:var(--vinho);color:var(--creme)}
 .vinho h2,.vinho .tag{color:var(--rose)}
-.vinho img{border-radius:20px}
+.vinho img,.retrato{border-radius:20px;width:100%}
+#duvidas h2{margin-bottom:24px}
 details{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px;max-width:760px;margin-inline:auto}
 summary{cursor:pointer;font-weight:600;color:var(--vinho)}
 details p{padding-top:10px;font-size:.9rem}
@@ -84,14 +83,13 @@ section{padding:60px 0}
 .acoes{justify-content:center}
 .faixa .w{grid-template-columns:1fr}
 .destaques{grid-template-columns:1fr;max-width:420px}
-.galeria{grid-template-columns:1fr 1fr;gap:10px}
 }
 </style>
 </head>
 <body>
 <header><div class="w">
- <a class="marca" href="#topo"><img src="img/icone.jpg" alt="">Dra. Lara Justino</a>
- <nav><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#fotos">Fotos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Agendar</a></nav>
+ <a class="marca" href="#topo"><img src="img/icone.jpg?v=2" alt="">Dra. Lara Justino</a>
+ <nav><a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Agendar</a></nav>
 </div></header>
 
 <main id="topo">
@@ -102,7 +100,7 @@ section{padding:60px 0}
   <p>Prótese dentária, implantes, cirurgia oral e estética para você voltar a sorrir, falar e mastigar com confiança.</p>
   <div class="acoes"><a class="btn" data-zap>Agendar avaliação</a><a class="btn linha" href="#tratamentos">Ver tratamentos</a></div>
  </div>
- <div class="foto"><img src="img/hero.jpg" alt="Dra. Lara Justino sorrindo"></div>
+ <div class="foto"><img src="img/hero.jpg?v=2" alt="Dra. Lara Justino sorrindo"></div>
 </div></section>
 
 <div class="faixa"><div class="w">
@@ -112,7 +110,7 @@ section{padding:60px 0}
 </div></div>
 
 <section id="sobre"><div class="w duas">
- <div class="foto"><img src="img/sobre.jpg" alt="Retrato da Dra. Lara Justino" loading="lazy"></div>
+ <div class="foto"><img src="img/sobre.jpg?v=2" alt="Retrato da Dra. Lara Justino" loading="lazy"></div>
  <div>
   <div class="tag">Sobre</div>
   <h2>Prazer, <em>Dra. Lara</em></h2>
@@ -139,38 +137,28 @@ section{padding:60px 0}
 <section><div class="w">
  <div class="centro"><div class="tag">Em destaque</div><h2>Sorrir sem medo <em>muda tudo</em></h2></div>
  <div class="destaques">
-  <div><img src="img/clareamento.jpg" alt="Condições especiais para clareamento caseiro e de consultório" loading="lazy"><a class="btn" data-zap="clareamento">Perguntar sobre clareamento</a></div>
-  <div><img src="img/protese.jpg" alt="Prótese fixa sem implante" loading="lazy"><a class="btn" data-zap="prótese fixa">Perguntar sobre prótese fixa</a></div>
- </div>
-</div></section>
-
-<section id="fotos" class="rosa"><div class="w">
- <div class="centro"><div class="tag">No consultório</div><h2>Informação que <em>cuida</em></h2><p>Explicar com clareza faz parte do atendimento.</p></div>
- <div class="galeria">
-  <img src="img/consultorio-1.jpg" alt="Dra. Lara explicando com modelos dentários" loading="lazy">
-  <img src="img/consultorio-2.jpg" alt="Dra. Lara no consultório" loading="lazy">
-  <img src="img/consultorio-3.jpg" alt="Dra. Lara falando sobre dor na mandíbula" loading="lazy">
-  <img src="img/consultorio-4.jpg" alt="Dra. Lara falando sobre saúde da gengiva" loading="lazy">
-  <img src="img/retrato.jpg" alt="Dra. Lara, cirurgiã-dentista" loading="lazy">
-  <img src="img/lara.jpg" alt="Dra. Lara em um jardim" style="object-position:center 30%" loading="lazy">
+  <div><img src="img/clareamento.jpg?v=2" alt="Condições especiais para clareamento caseiro e de consultório" loading="lazy"><a class="btn" data-zap="clareamento">Perguntar sobre clareamento</a></div>
+  <div><img src="img/protese.jpg?v=2" alt="Prótese fixa sem implante" loading="lazy"><a class="btn" data-zap="prótese fixa">Perguntar sobre prótese fixa</a></div>
  </div>
 </div></section>
 
 <section class="vinho"><div class="w duas">
  <div><div class="tag">Formação</div><h2>Estudo que vira resultado</h2><p>Apresentação no Instituto Cearense de Especialidades Odontológicas (ICEO / Uningá): <i>“Planejamento protético e complicações mecânicas da prótese protocolo sobre implantes: uma revisão de literatura”</i>.</p></div>
- <img src="img/formacao.jpg" alt="Dra. Lara apresentando seu trabalho sobre próteses em implantes" loading="lazy">
+ <img src="img/formacao.jpg?v=2" alt="Dra. Lara apresentando seu trabalho sobre próteses em implantes" loading="lazy">
 </div></section>
 
-<section id="duvidas"><div class="w">
- <div class="centro"><div class="tag">Dúvidas</div><h2>Perguntas <em>frequentes</em></h2></div>
+<section id="duvidas"><div class="w duas">
+ <img class="retrato" src="img/lara.jpg?v=2" alt="Dra. Lara Justino" loading="lazy">
+ <div><div class="tag">Dúvidas</div><h2>Perguntas <em>frequentes</em></h2>
  <details><summary>Como faço para agendar?</summary><p>Toque em qualquer botão de agendamento: a conversa abre direto no WhatsApp.</p></details>
  <details><summary>Qual prótese é indicada para mim?</summary><p>Depende de quantos dentes faltam e das condições da sua boca. A indicação é feita na avaliação.</p></details>
  <details><summary>Dá para fazer prótese fixa sem implante?</summary><p>Em alguns casos, sim, apoiando a prótese em dentes preparados. Só a avaliação confirma a indicação.</p></details>
  <details><summary>Clareamento é tudo igual?</summary><p>Não. Existe o de consultório e o caseiro, e o protocolo é definido para cada paciente.</p></details>
+ </div>
 </div></section>
 
 <section id="contato" class="final"><div class="w">
- <img src="img/logo.jpg" alt="Dra. Lara Justino, cirurgiã-dentista">
+ <img src="img/logo.jpg?v=2" alt="Dra. Lara Justino, cirurgiã-dentista">
  <h2>Agende sua avaliação</h2>
  <p>Serra da Ibiapaba – CE · WhatsApp (88) 99275-1361</p>
  <div class="acoes" style="justify-content:center"><a class="btn claro" data-zap>Agendar pelo WhatsApp</a><a class="btn claro" href="https://www.instagram.com/dra.laraajustino_/" target="_blank" rel="noopener">Instagram</a></div>
